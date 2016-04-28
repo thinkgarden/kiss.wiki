@@ -29,21 +29,33 @@ html code
 ```
 .article
 .bg
+.breadcrumbs
 .cart
 .heading{ }
 .search{ }
+.setting
 .media{}
 .mod{}
 .modal{ }
 .message{}
 .inner { }
+.logo
 .landing{ }
 .talk { }
 .widget{ }
 .share{}
+.social
 .form-login{ }
 .checkout
 .adjust-qty
+.result
+.main-page
+.categories
+.tag
+.channel
+.security
+.frequent
+.forums
 /* Variation of part inside Module */
 .talk .inner { }
 
@@ -56,23 +68,29 @@ title
 copy
 content
 divider
+separator
+list
 item
 icon
 label
 img
+taps
+menu
 submit
 login
 main
 top-part
 right_sidebar
 control
-img-wrapper
+img
 add
+remove
 price
 desc
 name
 heart
-amount 
+amount
+button
 ```
 
 ### modifier
@@ -97,23 +115,29 @@ with type
 mobile
 spacer
 trash
+help
+list
 ```
 
 with state
 ```
-parimay
+parimary
 greeting
 save
 delete
 error
-disable
 invalid
+disable
+active
 fixed
 open
-dropdown
+hidden
 loading
+loaded
+dropdown
 top
 middle
+empty
+fullpage
 ```
-
 
