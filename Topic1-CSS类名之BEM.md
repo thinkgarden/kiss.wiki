@@ -27,25 +27,56 @@ html code
 
 ### common block name
 ```
+.article
+.bg
+.cart
 .heading{ }
-
 .search{ }
-
-.mod { }
-
+.media{}
+.mod{}
+.modal{ }
+.message{}
 .inner { }
-
 .landing{ }
-
 .talk { }
-
+.widget{ }
+.share{}
+.form-login{ }
+.checkout
+.adjust-qty
 /* Variation of part inside Module */
 .talk .inner { }
 
 ```
 
-### block modifier
-use shape
+### element
+
+```
+title
+copy
+content
+divider
+item
+icon
+label
+img
+submit
+login
+main
+top-part
+right_sidebar
+control
+img-wrapper
+add
+price
+desc
+name
+heart
+amount 
+```
+
+### modifier
+with shape
 
 ```
 small
@@ -53,25 +84,36 @@ large
 rounded
 ```
 
-color
+with color
 
 ```
 green
-
 blue
+gray
 ```
 
-type
+with type
 ```
-input
+mobile
+spacer
+trash
 ```
 
-function
+with state
 ```
+parimay
 greeting
 save
 delete
+error
 disable
+invalid
+fixed
+open
+dropdown
+loading
+top
+middle
 ```
 
 
