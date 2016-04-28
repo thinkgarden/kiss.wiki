@@ -26,15 +26,19 @@ gulp.task("default", function () {
     .pipe(gulp.dest(PATHS.dist + '/assets/js'));
 });
 ```
+
  ### 图片合并
+
  gulp-imagemin
 
  ### 压缩CSS
+
  gulp-cssnano
 
  ### 压缩JS
 
  ### 版本控制 
+
  ```
   var rev = require("gulp-rev");
   var revReplace = require("gulp-rev-replace");
