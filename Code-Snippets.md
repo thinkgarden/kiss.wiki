@@ -1,3 +1,5 @@
+### CSS ClassName Helper Functions
+
 ```js
 /*!
  * classie v1.0.0
