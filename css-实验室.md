@@ -1,12 +1,11 @@
-### Responsive image
-- `srcset` and `sizes` attribute for <img> and the <picture> element. 
+### Responsive Image
+`srcset` and `sizes` attribute for <img> and the <picture> element. 
 
 ```css
-<img srcset="examples/images/image.jpg 1x, 
-  examples/images/image@2x.jpg 2x" alt="…">
+<img srcset="examples/images/image.jpg 1x, examples/images/image@2x.jpg 2x" alt="…">
 ```
 
-One image for 1x displays, a larger image for 2x displays. If we wanted to do that same thing, only as a background-image in CSS, we could do:
+One image for 1x displays, a larger image for 2x displays. If we wanted to do that same thing, only as a `background-image` in CSS, we could do:
 
 ```css
 .img {
@@ -35,6 +34,27 @@ There is another way as well, that is actually closer to how `srcset` works, and
       "examples/images/image-384.jpg" 1x,
       "examples/images/image-768.jpg" 2x,
     );
+}
+```
+
+** sizes in CSS **
+The `sizes` attribute in HTML is very directly related to CSS.In fact, it basically says: "This is how I intend to size this image in CSS, I'm just letting you know right now because you might need this information right this second and cannot wait for CSS to download first."
+
+```css
+<img sizes="(min-width: 40em) 80vw, 100vw" srcset=" ... "alt="…">
+```
+
+Which assumes something like this in the CSS:
+
+```css
+img {
+  width: 100%;
+}
+@media (min-width: 40em) {
+  /* Probably some parent element that limits the img width */
+  main {
+    width: 80%;
+  }
 }
 ```
 
