@@ -2,7 +2,8 @@
 `srcset` and `sizes` attribute for <img> and the <picture> element. 
 
 ```css
-<img srcset="examples/images/image.jpg 1x, examples/images/image@2x.jpg 2x" alt="…">
+<img srcset="examples/images/image.jpg 1x,
+  examples/images/image@2x.jpg 2x" alt="…">
 ```
 
 One image for 1x displays, a larger image for 2x displays. If we wanted to do that same thing, only as a `background-image` in CSS, we could do:
@@ -37,11 +38,16 @@ There is another way as well, that is actually closer to how `srcset` works, and
 }
 ```
 
-** sizes in CSS **
+### sizes in CSS 
+
 The `sizes` attribute in HTML is very directly related to CSS.In fact, it basically says: "This is how I intend to size this image in CSS, I'm just letting you know right now because you might need this information right this second and cannot wait for CSS to download first."
 
 ```css
-<img sizes="(min-width: 40em) 80vw, 100vw" srcset=" ... "alt="…">
+<img
+  sizes="(min-width: 400px) 80vw, 100vw"
+  srcset="examples/images/small.jpg 375w,
+          examples/images/big.jpg 1500w"
+  alt="…">
 ```
 
 Which assumes something like this in the CSS:
@@ -57,6 +63,37 @@ img {
   }
 }
 ```
+
+`sizes` alone doesn't work,it must be combine with `srcset` attribute.
+
+### picture in CSS
+
+```css
+<picture>
+  <source srcset="extralarge.jpg" media="(min-width: 1000px)">
+  <source srcset="large.jpg" media="(min-width: 800px)">
+  <img srcset="medium.jpg" alt="…">
+</picture>
+```
+This kind of thing is a fairly straight-forward conversion to media queries. The exact media queries are right there to copy:
+
+```css
+.img {
+  background-image: url(medium.jpg);
+}
+@media (min-width: 800px) {
+  .img {
+    background-image: url(large.jpg);
+  }
+}
+@media (min-width: 1000px) {
+  .img {
+    background-image: url(extralarge.jpg);
+  }
+}
+```
+- [Reference](https://css-tricks.com/responsive-images-css/)
+
 
 ### CSS Blend
 
