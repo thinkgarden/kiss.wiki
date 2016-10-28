@@ -1,6 +1,6 @@
 ### 属性简写
 
-### background
+#### background
 
 background 它包含以下属性：
 
@@ -24,35 +24,20 @@ background的简写也有些默认值：
 background属性的值不会继承，你可以只声明其中的一个，其它的值会被应用默认的。
 
 
-#### font 
-font包含以下属性：
+### common concept
 
-`font-style:normal||italic||oblique;`
+The gradients "axis" can go from left-to-right, top-to-bottom, or at any angle you chose.
 
-`font-variant:normal||small-caps;`
+Not declaring an angle will assume top-to-bottom:
 
-`font-weight:normal||bold||bolder|| ||lighter|| (100-900);`
 
-`font-size: (number+unit) || (xx-small-xx-large);`
+### Question
+How to calculate the reg?
 
-`line-height:normal|| (number+unit);`
-
-`font-family:name,"more names";`
-
-font的各个属性也都有默认值，记住这些默认值相对来说比较重要：
-
-```css
-font-style: normal;  
-font-variant:normal;  
-font-weight: normal;  
-font-size: inherit;  
-line-height: normal;  
-font-family:inherit;  
 ```
-事实上，font的简写是这些简写中最需要小心的一个，稍有疏忽就会造成一些意想不到的后果，所以，很多人并不赞成使用font缩写。
-
-![font property 简写](http://img.imooc.com/5594a63c0001fcc005000360.jpg)
-
+background-image: linear-gradient(45deg,#e7e879,#50b584);
+```
+What's the mean of percentage?
 
 ### 元素隐藏
 ```css
