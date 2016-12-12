@@ -22,3 +22,14 @@
 ![index与transform配图说明](http://cdn.w3cplus.com/cdn/farfuture/SFnXhLt61UF7yzw8uYPgniHXHfB0EvRbt9CWnsbz3OU/mtime:1471536004/sites/default/files/blogs/2016/1608/z-index-translatez-4.png)
 
 现在也就好理解为什么 perspective 和 translate3d 能够影响 DOM 的层级了，它们在屏幕和镜头之间的距离不同，所以就有了层次，移动端设备很好地表现了这个结论，但在 PC 的 Chrome 上测试则不然，我们仍需要 z-index 才会表现出我们需要的 层次关系。
+
+
+# Matrix
+
+`matrix(a, b, c, d, e, f)` does everything that the previously listed transformation do.
+
+The two arguments, `a` and `d` are for scaling the element in the X-direction and the Y-direction, respectively. Identically to that of the `scale(a, d)` method.
+
+The second and third arguments `b` and `c` are for skewing the element. The two values work identically to that of the `skew(b, c)` method.
+
+Finally, the last two arguments `e` and `f` are for translating the element in the X-direction and the Y-direction, respectively. Identically to that of the `translate(e, f)` method.
