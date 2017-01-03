@@ -1,3 +1,4 @@
+参考[flarum.org](http://flarum.org/)
 ```
 <script>
   $(function() {
