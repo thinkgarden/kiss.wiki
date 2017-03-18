@@ -1,3 +1,5 @@
+### js 时间格式化
+
 ```js
 Date.prototype.format = function(fmt){
 var o = {
@@ -17,4 +19,13 @@ for(var k in o)
         fmt = fmt.replace(RegExp.$1, (RegExp.$1.length==1) ? (o[k]) : (("00"+ o[k]).substr((""+ o[k]).length)));
 return fmt;
 };
+```
+
+### 时间操作
+
+```js
+// js获取month月的天数 
+var iDays  = new Date(year, month, 0).getDate();
+// js 获取month月的第一天是星期几 
+var iFirstDay = new Date(year, month - 1, 1).getDay();
 ```
